@@ -4,14 +4,6 @@ A frontend recreation of the **Lazarev Agency** website, built as a React practi
 
 > **Note:** This project recreates an earlier version of the Lazarev Agency website. The original website has since been redesigned, so this repository represents the version used as the reference during development.
 
-## 🚀 Live Demo
-
-🔗 **Live Demo:** `Add your Vercel/Netlify URL here`
-
-## 📸 Preview
-
-![Lazarev Agency UI Clone](./preview.png)
-
 ## ✨ Features
 
 * Modern agency-style landing page
@@ -48,6 +40,7 @@ src/
 ├── components/
 │   ├── Navbar.jsx
 │   ├── Video.jsx
+│   ├── Hero.jsx
 │   └── Analytics.jsx
 │
 ├── App.jsx
@@ -164,9 +157,9 @@ All trademarks, logos, and original design assets belong to their respective own
 
 **Faizan Ali**
 
-Frontend / Full-Stack Developer
+Frontend
 
-Focused on building modern web applications with React, Node.js, and modern web technologies.
+Focused on building modern web applications with React, Tailwindcss, and modern web technologies.
 
 ---
 
