@@ -15,7 +15,7 @@ const Analytics = () => {
             key={idx}
             className="
               relative flex flex-1 flex-col
-              max-w-full h-130
+              max-w-full h-100
               justify-between
               bg-black/30
               p-10
@@ -64,7 +64,7 @@ const Analytics = () => {
             key={idx + 4}
             className="
               relative flex flex-1 flex-col
-              w-full max-w-full h-130
+              w-full max-w-full h-100
               justify-between
               bg-black/30
               p-10
